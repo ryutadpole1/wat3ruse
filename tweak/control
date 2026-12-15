@@ -1,0 +1,9 @@
+Package: com.wat3ruse.redditi8fix
+Name: wat3ruse - Reddit iOS 8 Fix
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Fixes Reddit app on iOS 8: TLS 1.2, User-Agent, and API compatibility. Builds on macOS/Linux with Theos.
+Section: Tweaks
+Maintainer: ryutadpole1
+Author: ryutadpole1
+Depends: mobilesubstrate (>= 0.9.5000)
